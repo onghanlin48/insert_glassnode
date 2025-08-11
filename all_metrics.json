@@ -1,0 +1,27 @@
+[
+  "/addresses/profit_count",
+  "/addresses/profit_relative",
+  "/addresses/receiving_count",
+  "/addresses/receiving_from_exchanges_count",
+  "/addresses/receiving_from_exchanges_count_pit",
+  "/addresses/sending_count",
+  "/addresses/sending_to_exchanges_count",
+  "/addresses/sending_to_exchanges_count_pit",
+  "/addresses/supply_balance_0001_001",
+  "/addresses/supply_balance_001_01",
+  "/addresses/supply_balance_01_1",
+  "/addresses/supply_balance_01_10_ppm",
+  "/addresses/supply_balance_1000_10000_ppm",
+  "/addresses/supply_balance_100_1k",
+  "/addresses/supply_balance_10_100",
+  "/addresses/supply_balance_10_1000_ppm",
+  "/addresses/supply_balance_10k_100k",
+  "/addresses/supply_balance_1_10",
+  "/addresses/supply_balance_1k_10k",
+  "/addresses/supply_balance_above_10000_ppm",
+  "/addresses/supply_balance_less_0001",
+  "/addresses/supply_balance_less_01_ppm",
+  "/addresses/supply_balance_more_100k",
+  "/addresses/supply_distribution_relative"
+
+]
